@@ -1,6 +1,7 @@
 Welcome to the BlogStarRating wiki!
 
 I used created these classes to create the stars:
+
     .star0,.star1,.star2,.star3,.star4,.star5,.star6,.star7,.star8,.star9,.star10{
     font-family: FontAwesome;
     font-style: normal;
