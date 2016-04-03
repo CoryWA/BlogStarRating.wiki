@@ -15,9 +15,9 @@ I used created these classes to create the stars:
     .star5:after{content: "\f005 \f005 \f123 \f006 \f006";}
     .star6:after{content: "\f005 \f005 \f005 \f006 \f006";}
     .star7:after{content: "\f005 \f005 \f005 \f123 \f006";}
-.star8:after{content: "\f005 \f005 \f005 \f005 \f006";}
-.star9:after{content: "\f005 \f005 \f005 \f005 \f123";}
-.star10:after{content: "\f005 \f005 \f005 \f005 \f005";}
+    .star8:after{content: "\f005 \f005 \f005 \f005 \f006";}
+    .star9:after{content: "\f005 \f005 \f005 \f005 \f123";}
+    .star10:after{content: "\f005 \f005 \f005 \f005 \f005";}
 
 
 and I used this code to place the stars.
